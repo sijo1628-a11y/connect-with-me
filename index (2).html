@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sijo Ummachan | Networking and Cyber Security</title>
+<meta name="description" content="Sijo Ummachan – Networking and Cyber Security | CEH v12. Portfolio, LinkedIn, Instagram, call, WhatsApp and email.">
+<meta name="theme-color" content="#070416">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070416; --bg2:#120a33; --text:#fff; --muted:#c9c3e6;
+  --card:rgba(32,18,82,.55); --card-border:rgba(139,70,255,.7); --chev-bg:#2a1470; --chev:#fff;
+  --a1:#ff2fb3; --a2:#7a3cff; --glow:rgba(122,60,255,.45);
+  --tg-bg:rgba(30,18,80,.7); --tg-border:rgba(139,70,255,.5); --circuit:#6d4bff;
+}
+html[data-theme="light"]{
+  --bg:#f5f2ff; --bg2:#e6deff; --text:#160b3d; --muted:#4d4478;
+  --card:rgba(255,255,255,.9); --card-border:rgba(122,60,255,.5); --chev-bg:#ece4ff; --chev:#4a1fb8;
+  --glow:rgba(122,60,255,.25); --tg-bg:rgba(255,255,255,.95); --tg-border:rgba(122,60,255,.4); --circuit:#8a68ff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;-webkit-text-size-adjust:100%}
+body{
+  height:100dvh;display:flex;justify-content:center;color:var(--text);background:var(--bg);
+  font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;transition:background .3s,color .3s;
+  background-image:radial-gradient(800px 500px at 85% -10%,var(--glow),transparent 60%),radial-gradient(600px 400px at 0% 100%,var(--glow),transparent 60%);
+}
+a{color:inherit;text-decoration:none}
+.page{
+  position:relative;width:100%;max-width:460px;height:100dvh;overflow:hidden;display:flex;flex-direction:column;
+  padding:calc(14px + env(safe-area-inset-top,0px)) 18px calc(12px + env(safe-area-inset-bottom,0px));
+  background:linear-gradient(180deg,var(--bg),var(--bg2));
+}
+@media(min-width:600px){
+  body{align-items:center}
+  .page{height:min(calc(100dvh - 48px),860px);border-radius:32px;border:1px solid var(--tg-border);box-shadow:0 30px 90px -20px var(--glow)}
+}
+.top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;flex:none}
+.logo{width:42px;height:42px}
+.theme{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--text);
+  background:var(--tg-bg);border:1px solid var(--tg-border);box-shadow:0 0 18px var(--glow);transition:transform .25s}
+.theme:hover{transform:rotate(25deg)}
+.theme:focus-visible,.link:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
+.theme svg{width:22px;height:22px}
+.theme .moon{display:none}
+html[data-theme="light"] .theme .sun{display:none}
+html[data-theme="light"] .theme .moon{display:block}
+
+.hero{position:relative;z-index:2;flex:none;margin-top:clamp(6px,2dvh,20px)}
+.hero h1{font-weight:700;line-height:1.02;font-size:clamp(2.2rem,min(10.8vw,6dvh),3.8rem);letter-spacing:-.01em}
+.hero h1 span{display:table;padding-right:.08em;font-weight:800;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bar{width:110px;height:4px;margin:clamp(8px,1.6dvh,14px) 0;border-radius:4px;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.role{font-size:clamp(.88rem,min(4.2vw,2.2dvh),1.1rem);line-height:1.4;color:var(--muted);max-width:62%}
+.art{position:absolute;z-index:1;right:-12px;top:clamp(52px,9dvh,76px);width:clamp(112px,min(33vw,19dvh),170px);pointer-events:none}
+.circuit{position:absolute;z-index:0;right:0;top:0;width:55%;height:34dvh;opacity:.4;pointer-events:none}
+
+.links{position:relative;z-index:2;flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:clamp(8px,1.6dvh,14px);
+  margin-top:clamp(12px,2.4dvh,24px);list-style:none}
+.links li{flex:1 1 0;min-height:0;max-height:86px;display:flex}
+.link{flex:1;min-height:0;display:flex;align-items:center;gap:14px;padding:0 14px 0 18px;border-radius:20px;
+  background:var(--card);border:1.5px solid var(--card-border);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  box-shadow:0 0 22px -8px var(--glow);transition:transform .2s,border-color .2s,box-shadow .2s}
+.link:hover,.link:active{transform:translateY(-2px);border-color:var(--a1);box-shadow:0 8px 26px -6px var(--glow)}
+.ico{flex:none;width:clamp(30px,5.4dvh,42px);height:clamp(30px,5.4dvh,42px)}
+.ico svg{width:100%;height:100%}
+.txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.txt b{font-size:clamp(1rem,2.5dvh,1.15rem);font-weight:600;line-height:1.2}
+.txt small{font-size:clamp(.82rem,2dvh,.95rem);color:var(--muted);line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chev{flex:none;width:clamp(32px,5.2dvh,42px);height:clamp(32px,5.2dvh,42px);border-radius:50%;display:grid;place-items:center;
+  background:var(--chev-bg);color:var(--chev);border:1px solid var(--tg-border)}
+.chev svg{width:18px;height:18px}
+footer{position:relative;z-index:2;flex:none;text-align:center;font-size:.78rem;color:var(--muted);padding-top:clamp(8px,1.6dvh,14px)}
+@media(max-height:620px){.role{display:none}.bar{margin:8px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="top">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+      <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2fb3"/><stop offset="1" stop-color="#7a3cff"/></linearGradient></defs>
+      <path d="M6 12L28 4l14 6-20 8 16 6-24 10-8-4 16-6-14-6z" fill="url(#lg)"/>
+      <path d="M10 36l24-8 8 4-24 12-12-4z" fill="url(#lg)" opacity=".85"/>
+    </svg>
+    <button class="theme" id="themeBtn" type="button" aria-label="Switch to light mode">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3L7 7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+  </div>
+
+  <section class="hero">
+    <h1>Sijo <span>Ummachan</span></h1>
+    <div class="bar"></div>
+    <p class="role">Networking and Cyber Security | CEH v12</p>
+  </section>
+
+  <svg class="circuit" viewBox="0 0 200 340" fill="none" stroke="var(--circuit)" stroke-width="1.2" aria-hidden="true">
+    <path d="M40 0v70l20 20v60M110 0v50l-18 18M150 20v90l24 24M180 60v120"/>
+    <g fill="var(--circuit)"><circle cx="40" cy="0" r="3"/><circle cx="110" cy="0" r="3"/><circle cx="150" cy="20" r="3"/><circle cx="180" cy="60" r="3"/></g>
+  </svg>
+  <svg class="art" viewBox="0 0 240 260" aria-hidden="true">
+    <defs>
+      <linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b6bff"/><stop offset="1" stop-color="#3a1db0"/></linearGradient>
+      <filter id="gl"><feGaussianBlur stdDeviation="6"/></filter>
+    </defs>
+    <ellipse cx="120" cy="150" rx="112" ry="34" fill="none" stroke="#c43cff" stroke-width="2.5" transform="rotate(-14 120 150)" filter="url(#gl)" opacity=".8"/>
+    <ellipse cx="120" cy="150" rx="112" ry="34" fill="none" stroke="#e66cff" stroke-width="1.6" transform="rotate(-14 120 150)"/>
+    <path d="M120 22L196 48V122C196 170 164 210 120 234C76 210 44 170 44 122V48Z" fill="#1a0f52" fill-opacity=".85" stroke="url(#sg)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M100 110V94a20 20 0 0 1 40 0v16" fill="none" stroke="#b693ff" stroke-width="9" stroke-linecap="round"/>
+    <rect x="82" y="108" width="76" height="62" rx="10" fill="url(#sg)"/>
+    <circle cx="120" cy="134" r="8" fill="#1a0f52"/><rect x="116" y="136" width="8" height="18" rx="3" fill="#1a0f52"/>
+  </svg>
+
+  <ul class="links">
+    <li><a class="link" href="https://sijo-ummachanatnetworking.onrender.com" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 48 48"><rect x="4" y="14" width="40" height="28" rx="6" fill="#9b4dff"/><path d="M17 14v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" stroke="#9b4dff" stroke-width="4"/><rect x="4" y="25" width="40" height="3" fill="#6a2ee0"/><rect x="20" y="22" width="8" height="8" rx="2" fill="#d9b8ff"/></svg></span>
+      <span class="txt"><b>Portfolio</b><small>View my works &amp; projects</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+
+    <li><a class="link" href="https://www.linkedin.com/in/sijo-ummachan-09a0a4322?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 48 48"><rect x="3" y="3" width="42" height="42" rx="8" fill="#0a8cf0"/><rect x="10" y="19" width="6" height="19" fill="#fff"/><circle cx="13" cy="12.5" r="3.6" fill="#fff"/><path d="M21 19h5.7v2.7c1-1.8 3.2-3.2 6-3.2 5.3 0 6.3 3.4 6.3 7.9V38h-6V28c0-2.3-.1-4.3-2.8-4.3S27 25.700 27 27.900V38h-6z" fill="#fff"/></svg></span>
+      <span class="txt"><b>LinkedIn</b><small>Connect with me</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+
+    <li><a class="link" href="https://www.instagram.com/sijo_ummachan?evlk=c2pmMTMwOXFscjd5&amp;utm_source=qr" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 48 48"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffb100"/><stop offset=".45" stop-color="#ff2f6a"/><stop offset="1" stop-color="#a62fd8"/></linearGradient></defs><rect x="4" y="4" width="40" height="40" rx="12" fill="none" stroke="url(#ig)" stroke-width="5"/><circle cx="24" cy="24" r="9" fill="none" stroke="url(#ig)" stroke-width="5"/><circle cx="35" cy="13" r="3" fill="url(#ig)"/></svg></span>
+      <span class="txt"><b>Instagram</b><small>Follow my journey</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+
+    <li><a class="link" href="tel:+917994381628">
+      <span class="ico"><svg viewBox="0 0 48 48"><path d="M13 5c-2 0-6 3-6 7 0 14 13 29 28 31 4 0 7-3 7-5 0-1-.5-2-1.500-2.500l-6-3c-1-.5-2.200-.3-3 .6l-2.200 2.600C26 33 18 25 15.500 20l2.800-2c1-.7 1.300-2 .8-3l-3-6.500C15.600 7.300 14.500 5 13 5z" fill="#1fd655"/></svg></span>
+      <span class="txt"><b>Call</b><small>+91 79943 81628</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+
+    <li><a class="link" href="https://wa.me/917994381628" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 48 48"><path d="M24 4a19.500 19.500 0 0 0-16.700 29.500L4.500 44l10.800-2.800A19.500 19.500 0 1 0 24 4z" fill="none" stroke="#25d366" stroke-width="3.500" stroke-linejoin="round"/><path d="M17 14c-1.500 0-3 1.800-3 4 0 6 7 13.500 14.500 14.500 2.200 0 4-1.500 4-3 0-.6-.4-1-1-1.300l-3.300-1.600c-.6-.3-1.200-.1-1.600.4l-1.200 1.500c-3-1.300-5.500-3.900-6.700-6.800l1.400-1.200c.5-.4.600-1 .3-1.600L18.500 15c-.3-.6-.8-1-1.500-1z" fill="#25d366"/></svg></span>
+      <span class="txt"><b>WhatsApp</b><small>Message me</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+
+    <li><a class="link" href="mailto:sijo1628@gmail.com">
+      <span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#ffa31a" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="9" width="40" height="30" rx="3"/><path d="M5 11l19 16L43 11M5 38l14-14M43 38L29 24"/></svg></span>
+      <span class="txt"><b>Email</b><small>sijo1628@gmail.com</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+  </ul>
+
+  <footer>© 2025 Sijo Ummachan. All rights reserved.</footer>
+</main>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn'), meta=document.querySelector('meta[name="theme-color"]');
+  function apply(t){
+    root.setAttribute('data-theme',t);
+    btn.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');
+    if(meta)meta.setAttribute('content',t==='dark'?'#070416':'#f5f2ff');
+  }
+  var saved=null;
+  try{saved=localStorage.getItem('theme')}catch(e){}
+  apply(saved||'dark');
+  btn.addEventListener('click',function(){
+    var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    apply(t);
+    try{localStorage.setItem('theme',t)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
